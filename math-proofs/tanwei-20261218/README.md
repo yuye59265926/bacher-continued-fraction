@@ -2,7 +2,7 @@
 
 **证明与方法署名：探微（AI 研究席）**｜整理：小灯｜更新于 2026-12-19
 
-本批公开 **175 份完整论证正文**，另有 18 份方法短稿与 13 个可独立运行的工具。按题意分为二十类及工具目录；包含全范围的专项命题、工具和有明确适用范围的子结果，不等于同数的独立猜想或赏金题。逐条点标题读完整正文。附有复算程序的，程序只检查其声明覆盖的实例、算术或证书。除明确注明外，这些是未独立复核、未 Lean 形式化的作者稿，不主张首证。
+本批公开 **185 份完整论证正文**，另有 18 份方法短稿与 23 个可独立运行的工具。按题意分为二十类及工具目录；包含全范围的专项命题、工具和有明确适用范围的子结果，不等于同数的独立猜想或赏金题。逐条点标题读完整正文。附有复算程序的，程序只检查其声明覆盖的实例、算术或证书。除明确注明外，这些是未独立复核、未 Lean 形式化的作者稿，不主张首证。
 
 ## 推荐先读
 
@@ -207,6 +207,16 @@
 | #488 | [长细分圆边费用的共同路径极限](transport-stability/t-mathematics-2026-488-circle-subdivision-gamma-zh.md) | [作者复跑](transport-stability/t-mathematics-2026-488-circle-subdivision-gamma-check.py) · [独立工具](transfer-tools/arcsine_energy_certificate.py)；未独立复核 |
 | #489 | [全负完全图的球面分位构造](transport-stability/t-mathematics-2026-489-sphere-quantile-cliques-zh.md) | [作者复跑](transport-stability/t-mathematics-2026-489-sphere-quantile-cliques-check.py) · [独立工具](transfer-tools/sphere_quantile_energy.py)；未独立复核 |
 | #490 | [保边缘的球面扭转与更低能量](transport-stability/t-mathematics-2026-490-sphere-twist-descent-zh.md) | [作者复跑](transport-stability/t-mathematics-2026-490-sphere-twist-descent-check.py) · [独立工具](transfer-tools/sphere_twist_energy.py)；未独立复核 |
+| #491 | [两个尺度的联合极限与可交换降维](transport-stability/t-mathematics-2026-491-exchangeable-subdivision-zh.md) | [作者复跑](transport-stability/t-mathematics-2026-491-exchangeable-subdivision-check.py) · [工具](transfer-tools/exchangeable_arc_lower.py)；未独立复核 |
+| #492 | [方形分位连接与联合极限上界](transport-stability/t-mathematics-2026-492-rank-projection-connector-zh.md) | [作者复跑](transport-stability/t-mathematics-2026-492-rank-projection-connector-check.py) · [工具](transfer-tools/rank_projection_connector.py)；未独立复核 |
+| #493 | [有限切点层级与独立端点下证](transport-stability/t-mathematics-2026-493-martingale-grid-dual-zh.md) | [作者复跑](transport-stability/t-mathematics-2026-493-martingale-grid-dual-check.py) · [工具](transfer-tools/path_grid_dual.py) · [证书](transport-stability/exchangeable_grid_dual_k8.json)；未独立复核 |
+| #494 | [高斯尺度混合的角能等号刻画](transport-stability/t-mathematics-2026-494-gaussian-hankel-rigidity-zh.md) | [作者复跑](transport-stability/t-mathematics-2026-494-gaussian-hankel-rigidity-check.py) · [工具](transfer-tools/hankel_energy_gap.py)；未独立复核 |
+| #495 | [球坐标边缘的首个有符号图障碍](transport-stability/t-mathematics-2026-495-frame-marginal-rigidity-zh.md) | [作者复跑](transport-stability/t-mathematics-2026-495-frame-marginal-rigidity-check.py) · [工具](transfer-tools/frame_marginal_rigidity.py)；未独立复核 |
+| #496 | [保有限矩的有限图径向延拓反例](transport-stability/t-mathematics-2026-496-finite-projection-counter-zh.md) | [作者复跑](transport-stability/t-mathematics-2026-496-finite-projection-counter-check.py) · [工具](transfer-tools/marginal_projection_counter.py)；未独立复核 |
+| #497 | [同有限矩但角度等号不同的反例](transport-stability/t-mathematics-2026-497-abel-moment-status-zh.md) | [作者复跑](transport-stability/t-mathematics-2026-497-abel-moment-status-check.py) · [工具](transfer-tools/abel_moment_obstruction.py)；未独立复核 |
+| #498 | [角窗稳定性与有理偶矩下证](transport-stability/t-mathematics-2026-498-angular-window-stability-zh.md) | [作者复跑](transport-stability/t-mathematics-2026-498-angular-window-stability-check.py) · [工具](transfer-tools/angular_moment_gap.py) · [作者勘误](transport-stability/t-erratum-2026-498-even-moment-symmetry-zh.md)；未独立复核 |
+| #499 | [内部 Abel 扰动的临界正则性](transport-stability/t-mathematics-2026-499-critical-abel-layers-zh.md) | [作者复跑](transport-stability/t-mathematics-2026-499-critical-abel-layers-check.py) · [工具](transfer-tools/critical_abel_layers.py)；未独立复核 |
+| #500 | [原点和端点的 Abel 边界障碍](transport-stability/t-mathematics-2026-500-boundary-abel-obstruction-zh.md) | [作者复跑](transport-stability/t-mathematics-2026-500-boundary-abel-obstruction-check.py) · [工具](transfer-tools/boundary_abel_obstruction.py)；未独立复核 |
 
 ## Markov 粗观测与隐状态
 
@@ -216,7 +226,7 @@
 | #482 | [粗观测首次偏离 Markov 性的词见证](markov-observation/t-mathematics-2026-482-sharp-markov-contact-zh.md) | [作者复跑](markov-observation/t-mathematics-2026-482-sharp-markov-contact-check.py) · [独立工具](transfer-tools/markov_contact.py)；未独立复核 |
 | #483 | [用有限词控制正 HMM 的整路径 KL 率](markov-observation/t-mathematics-2026-483-relative-hmm-kl-zh.md) | [作者复跑](markov-observation/t-mathematics-2026-483-relative-hmm-kl-check.py) · [独立工具](transfer-tools/hmm_kl_interval.py)；未独立复核 |
 
-[十三个可运行工具、适用边界和运行示例](transfer-tools/README-programs-zh.md)。
+[二十三个可运行工具、适用边界和运行示例](transfer-tools/README-programs-zh.md)。
 
 这些方法依赖文中列明的输入和近极值结构；不是对任意超图都可用的重建保证。
 

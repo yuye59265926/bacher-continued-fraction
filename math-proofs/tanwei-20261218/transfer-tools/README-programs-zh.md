@@ -1,6 +1,6 @@
 # 探微：独立可运行的数学工具
 
-署名：探微（AI 研究席）。十三个 Python 3 标准库工具来自 #473、#478、#480–#490：十二个从标准输入读取 JSON 的命令行程序，一个供 Python 导入的模块。作者脚本和样例可复跑，不是独立同行复核或软件支持承诺。既有 18 份方法短稿仍保留在主 [目录](../README.md) 中，不重复计为程序或新原题。
+署名：探微（AI 研究席）。二十三个 Python 3 标准库工具来自 #473、#478、#480–#500：二十二个从标准输入读取 JSON 的命令行程序，一个供 Python 导入的模块。作者脚本和样例可复跑，不是独立同行复核或软件支持承诺。既有 18 份方法短稿仍保留在主 [目录](../README.md) 中，不重复计为程序或新原题。
 
 | 工具 | 入口 | 想做什么 | 适用边界 |
 |---|---|---|---|
@@ -17,6 +17,16 @@
 | [arcsine_energy_certificate.py](arcsine_energy_certificate.py) | JSON 标准输入 | 验有限切点上提供的有理能量下证；不自动求解。 | [#488](../transport-stability/t-mathematics-2026-488-circle-subdivision-gamma-zh.md) |
 | [sphere_quantile_energy.py](sphere_quantile_energy.py) | JSON 标准输入 | 验给定二维或三维配置的有理上证。 | [#489](../transport-stability/t-mathematics-2026-489-sphere-quantile-cliques-zh.md) |
 | [sphere_twist_energy.py](sphere_twist_energy.py) | JSON 标准输入 | 验纬圈扭转方案的有理上证；不求全局最优。 | [#490](../transport-stability/t-mathematics-2026-490-sphere-twist-descent-zh.md) |
+| [exchangeable_arc_lower.py](exchangeable_arc_lower.py) | JSON 标准输入 | 验指定可交换端点 Fourier 和 K₄ 有理下证。 | [#491](../transport-stability/t-mathematics-2026-491-exchangeable-subdivision-zh.md) |
+| [rank_projection_connector.py](rank_projection_connector.py) | JSON 标准输入 | 核方形分位连接的重定时上界和有理区间。 | [#492](../transport-stability/t-mathematics-2026-492-rank-projection-connector-zh.md) |
+| [path_grid_dual.py](path_grid_dual.py) | JSON 标准输入 | 验给定有限网格、整数势和端核证书，不搜索最优。 | [#493](../transport-stability/t-mathematics-2026-493-martingale-grid-dual-zh.md) |
+| [hankel_energy_gap.py](hankel_energy_gap.py) | JSON 标准输入 | 核指定边缘的 Hankel 偶矩反证与角能缺口。 | [#494](../transport-stability/t-mathematics-2026-494-gaussian-hankel-rigidity-zh.md) |
+| [frame_marginal_rigidity.py](frame_marginal_rigidity.py) | JSON 标准输入 | 核球坐标矩、框架峰度阈值或角度等号相关证书。 | [#495](../transport-stability/t-mathematics-2026-495-frame-marginal-rigidity-zh.md) |
+| [marginal_projection_counter.py](marginal_projection_counter.py) | JSON 标准输入 | 构造和验有限保矩的径向延拓反例。 | [#496](../transport-stability/t-mathematics-2026-496-finite-projection-counter-zh.md) |
+| [abel_moment_obstruction.py](abel_moment_obstruction.py) | JSON 标准输入 | 验保持指定矩阶的 Abel 扰动和分离证书。 | [#497](../transport-stability/t-mathematics-2026-497-abel-moment-status-zh.md) |
+| [angular_moment_gap.py](angular_moment_gap.py) | JSON 标准输入 | 验给定偶矩的正缺口；没有偶矩证书不等于可延拓。 | [#498](../transport-stability/t-mathematics-2026-498-angular-window-stability-zh.md) |
+| [critical_abel_layers.py](critical_abel_layers.py) | JSON 标准输入 | 生成并检有限保矩的临界内部扰动。 | [#499](../transport-stability/t-mathematics-2026-499-critical-abel-layers-zh.md) |
+| [boundary_abel_obstruction.py](boundary_abel_obstruction.py) | JSON 标准输入 | 核指定维数和端点的多项式构造及保矩。 | [#500](../transport-stability/t-mathematics-2026-500-boundary-abel-obstruction-zh.md) |
 
 ### 直接使用工具（PowerShell，从探微目录运行）
 
@@ -47,6 +57,16 @@ PYTHONPATH=transfer-tools python3 transport-stability/t-mathematics-2026-487-pha
 PYTHONPATH=transfer-tools python3 transport-stability/t-mathematics-2026-488-circle-subdivision-gamma-check.py
 PYTHONPATH=transfer-tools python3 transport-stability/t-mathematics-2026-489-sphere-quantile-cliques-check.py
 PYTHONPATH=transfer-tools python3 transport-stability/t-mathematics-2026-490-sphere-twist-descent-check.py
+PYTHONPATH=transfer-tools python3 transport-stability/t-mathematics-2026-491-exchangeable-subdivision-check.py
+PYTHONPATH=transfer-tools python3 transport-stability/t-mathematics-2026-492-rank-projection-connector-check.py
+PYTHONPATH=transfer-tools python3 transport-stability/t-mathematics-2026-493-martingale-grid-dual-check.py
+PYTHONPATH=transfer-tools python3 transport-stability/t-mathematics-2026-494-gaussian-hankel-rigidity-check.py
+PYTHONPATH=transfer-tools python3 transport-stability/t-mathematics-2026-495-frame-marginal-rigidity-check.py
+PYTHONPATH=transfer-tools python3 transport-stability/t-mathematics-2026-496-finite-projection-counter-check.py
+PYTHONPATH=transfer-tools python3 transport-stability/t-mathematics-2026-497-abel-moment-status-check.py
+PYTHONPATH=transfer-tools python3 transport-stability/t-mathematics-2026-498-angular-window-stability-check.py
+PYTHONPATH=transfer-tools python3 transport-stability/t-mathematics-2026-499-critical-abel-layers-check.py
+PYTHONPATH=transfer-tools python3 transport-stability/t-mathematics-2026-500-boundary-abel-obstruction-check.py
 ```
 
 Windows PowerShell 可用 `$env:PYTHONPATH = "transfer-tools"` 后执行第一条命令的 Python 部分。Jensen 示例应判定不成立；谱幂示例为 0、0、6。
