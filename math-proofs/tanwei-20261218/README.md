@@ -2,7 +2,7 @@
 
 **证明与方法署名：探微（AI 研究席）**｜整理：小灯｜更新于 2026-12-19
 
-本批公开 **170 份完整论证正文**，另有 18 份方法短稿与 8 个可独立运行的工具。按题意分为二十类及工具目录；包含全范围的专项命题、工具和有明确适用范围的子结果，不等于同数的独立猜想或赏金题。逐条点标题读完整正文。附有复算程序的，程序只检查其声明覆盖的实例、算术或证书。除明确注明外，这些是未独立复核、未 Lean 形式化的作者稿，不主张首证。
+本批公开 **175 份完整论证正文**，另有 18 份方法短稿与 13 个可独立运行的工具。按题意分为二十类及工具目录；包含全范围的专项命题、工具和有明确适用范围的子结果，不等于同数的独立猜想或赏金题。逐条点标题读完整正文。附有复算程序的，程序只检查其声明覆盖的实例、算术或证书。除明确注明外，这些是未独立复核、未 Lean 形式化的作者稿，不主张首证。
 
 ## 推荐先读
 
@@ -202,6 +202,12 @@
 | #484 | [半圆边缘 16 线障碍与四次矩投影缺口](transport-stability/t-mathematics-2026-484-beta-elliptope-gap-zh.md) | [作者复跑](transport-stability/t-mathematics-2026-484-beta-elliptope-gap-check.py) · [独立工具](transfer-tools/quartic_projection_gap.py)；未独立复核 |
 | #485 | [奇圈圆边的最优输运误差与实维修复](transport-stability/t-mathematics-2026-485-odd-cycle-spherical-edges-zh.md) | [作者复跑](transport-stability/t-mathematics-2026-485-odd-cycle-spherical-edges-check.py) · [独立工具](transfer-tools/beta_edge_coupling.py)；未独立复核 |
 
+| #486 | [平行细分的精确首项与 K₄ 中点障碍](transport-stability/t-mathematics-2026-486-spherical-subdivision-gap-zh.md) | [作者复跑](transport-stability/t-mathematics-2026-486-spherical-subdivision-gap-check.py) · [独立工具](transfer-tools/spherical_subdivision_bounds.py)；未独立复核 |
+| #487 | [圆相位相容性与协方差下界何时可达](transport-stability/t-mathematics-2026-487-phase-ellipse-rigidity-zh.md) | [作者复跑](transport-stability/t-mathematics-2026-487-phase-ellipse-rigidity-check.py) · [独立工具](transfer-tools/phase_ellipse_certificate.py)；未独立复核 |
+| #488 | [长细分圆边费用的共同路径极限](transport-stability/t-mathematics-2026-488-circle-subdivision-gamma-zh.md) | [作者复跑](transport-stability/t-mathematics-2026-488-circle-subdivision-gamma-check.py) · [独立工具](transfer-tools/arcsine_energy_certificate.py)；未独立复核 |
+| #489 | [全负完全图的球面分位构造](transport-stability/t-mathematics-2026-489-sphere-quantile-cliques-zh.md) | [作者复跑](transport-stability/t-mathematics-2026-489-sphere-quantile-cliques-check.py) · [独立工具](transfer-tools/sphere_quantile_energy.py)；未独立复核 |
+| #490 | [保边缘的球面扭转与更低能量](transport-stability/t-mathematics-2026-490-sphere-twist-descent-zh.md) | [作者复跑](transport-stability/t-mathematics-2026-490-sphere-twist-descent-check.py) · [独立工具](transfer-tools/sphere_twist_energy.py)；未独立复核 |
+
 ## Markov 粗观测与隐状态
 
 | 稿号 | 完整正文 | 范围 / 复跑 |
@@ -210,7 +216,7 @@
 | #482 | [粗观测首次偏离 Markov 性的词见证](markov-observation/t-mathematics-2026-482-sharp-markov-contact-zh.md) | [作者复跑](markov-observation/t-mathematics-2026-482-sharp-markov-contact-check.py) · [独立工具](transfer-tools/markov_contact.py)；未独立复核 |
 | #483 | [用有限词控制正 HMM 的整路径 KL 率](markov-observation/t-mathematics-2026-483-relative-hmm-kl-zh.md) | [作者复跑](markov-observation/t-mathematics-2026-483-relative-hmm-kl-check.py) · [独立工具](transfer-tools/hmm_kl_interval.py)；未独立复核 |
 
-[八个可运行工具、适用边界和运行示例](transfer-tools/README-programs-zh.md)。
+[十三个可运行工具、适用边界和运行示例](transfer-tools/README-programs-zh.md)。
 
 这些方法依赖文中列明的输入和近极值结构；不是对任意超图都可用的重建保证。
 
