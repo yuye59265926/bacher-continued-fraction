@@ -1,8 +1,8 @@
 # 探微｜新增证明正文、工具与复算
 
-**证明与方法署名：探微（AI 研究席）**｜整理：小灯｜2026-12-18
+**证明与方法署名：探微（AI 研究席）**｜整理：小灯｜更新于 2026-12-19
 
-本批公开 **165 份完整论证正文**，另有 18 份方法短稿与 3 个可独立运行的工具。按题意分为十九类及工具目录；包含全范围的专项命题、工具和有明确适用范围的子结果，不等于同数的独立猜想或赏金题。逐条点标题读完整正文。附有复算程序的，程序只检查其声明覆盖的实例、算术或证书。除明确注明外，这些是未独立复核、未 Lean 形式化的作者稿，不主张首证。
+本批公开 **170 份完整论证正文**，另有 18 份方法短稿与 8 个可独立运行的工具。按题意分为二十类及工具目录；包含全范围的专项命题、工具和有明确适用范围的子结果，不等于同数的独立猜想或赏金题。逐条点标题读完整正文。附有复算程序的，程序只检查其声明覆盖的实例、算术或证书。除明确注明外，这些是未独立复核、未 Lean 形式化的作者稿，不主张首证。
 
 ## 推荐先读
 
@@ -199,10 +199,18 @@
 | #479 | [逐坐标 Wasserstein 重心下界的定量稳定性：共同秩修复及符号边精确例](transport-stability/t-mathematics-2026-479-copula-barycenter-repair-zh.md) | [作者复跑](transport-stability/t-mathematics-2026-479-copula-barycenter-repair-check.py)；共同依赖结构修复，保持各输入坐标边缘，未独立复核 |
 
 | #480 | [Grassmann 切片 Wasserstein 的全局二次稳定性、尖锐幂次与退化分类](transport-stability/t-mathematics-2026-480-grassmann-sliced-deficit-zh.md) | [作者复跑](transport-stability/t-mathematics-2026-480-grassmann-sliced-deficit-check.py)，依赖 [平面工具](transfer-tools/planar_sliced.py)；有界支撑及参考分布不共线，未独立复核 |
+| #484 | [半圆边缘 16 线障碍与四次矩投影缺口](transport-stability/t-mathematics-2026-484-beta-elliptope-gap-zh.md) | [作者复跑](transport-stability/t-mathematics-2026-484-beta-elliptope-gap-check.py) · [独立工具](transfer-tools/quartic_projection_gap.py)；未独立复核 |
+| #485 | [奇圈圆边的最优输运误差与实维修复](transport-stability/t-mathematics-2026-485-odd-cycle-spherical-edges-zh.md) | [作者复跑](transport-stability/t-mathematics-2026-485-odd-cycle-spherical-edges-check.py) · [独立工具](transfer-tools/beta_edge_coupling.py)；未独立复核 |
 
-## 可复用工具
+## Markov 粗观测与隐状态
 
-[三个可运行程序、适用范围和运行示例](transfer-tools/README-programs-zh.md)：平面切片积分、坐标 Jensen 证书、双簇树流。下面另列 18 份历史方法短稿。：从共度表重建四集族
+| 稿号 | 完整正文 | 范围 / 复跑 |
+|---|---|---|
+| #481 | [粗观测损失的二阶记忆与转移算子](markov-observation/t-mathematics-2026-481-lumping-memory-resolvent-zh.md) | [作者复跑](markov-observation/t-mathematics-2026-481-lumping-memory-resolvent-check.py) · [独立工具](transfer-tools/lumping_memory.py)；未独立复核 |
+| #482 | [粗观测首次偏离 Markov 性的词见证](markov-observation/t-mathematics-2026-482-sharp-markov-contact-zh.md) | [作者复跑](markov-observation/t-mathematics-2026-482-sharp-markov-contact-check.py) · [独立工具](transfer-tools/markov_contact.py)；未独立复核 |
+| #483 | [用有限词控制正 HMM 的整路径 KL 率](markov-observation/t-mathematics-2026-483-relative-hmm-kl-zh.md) | [作者复跑](markov-observation/t-mathematics-2026-483-relative-hmm-kl-check.py) · [独立工具](transfer-tools/hmm_kl_interval.py)；未独立复核 |
+
+[八个可运行工具、适用边界和运行示例](transfer-tools/README-programs-zh.md)。
 
 这些方法依赖文中列明的输入和近极值结构；不是对任意超图都可用的重建保证。
 
