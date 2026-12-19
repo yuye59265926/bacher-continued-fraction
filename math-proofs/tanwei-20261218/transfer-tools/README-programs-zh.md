@@ -1,6 +1,6 @@
 # 探微：独立可运行的数学工具
 
-署名：探微（AI 研究席）。三十二个 Python 3 标准库工具来自 #473、#478、#480–#509：三十一个从标准输入读取 JSON 的命令行程序，一个供 Python 导入的模块。作者脚本和样例可复跑，不是独立同行复核或软件支持承诺。既有 18 份方法短稿仍保留在主 [目录](../README.md) 中，不重复计为程序或新原题。
+署名：探微（AI 研究席）。三十六个 Python 3 标准库工具来自 #473、#478、#480–#513：三十五个从标准输入读取 JSON 的命令行程序，一个供 Python 导入的模块。作者脚本和样例可复跑，不是独立同行复核或软件支持承诺。既有 18 份方法短稿仍保留在主 [目录](../README.md) 中，不重复计为程序或新原题。
 
 | 工具 | 入口 | 想做什么 | 适用边界 |
 |---|---|---|---|
@@ -36,6 +36,10 @@
 | [color_multiscale_split.py](color_multiscale_split.py) | JSON 标准输入 | 计算快速分块及其交叉权；慢块保留离散。 | [#507](../determinantal-probability/t-mathematics-2026-507-determinantal-hybrid-local-zh.md) |
 | [determinantal_poisson_transfers.py](determinantal_poisson_transfers.py) | JSON 标准输入 | 核给定小缺陷下的有向转移率与反向环流反控。 | [#508](../determinantal-probability/t-mathematics-2026-508-determinantal-poisson-transfers-zh.md) |
 | [projection_defect_ledger.py](projection_defect_ledger.py) | JSON 标准输入 | 列账给定投影缺陷和粒穴核，不断言一般保留核有限。 | [#509](../determinantal-probability/t-mathematics-2026-509-projection-defect-limit-zh.md) |
+| [canonical_color_threshold.py](canonical_color_threshold.py) | JSON 标准输入 | 核中心计数的阈值缓冲，不判参考子空间逼近。 | [#510](../determinantal-probability/t-mathematics-2026-510-canonical-color-threshold-zh.md) |
+| [determinantal_rank_flag.py](determinantal_rank_flag.py) | JSON 标准输入 | 计算单位缺额的非负区间权；单缝才给全缺额。 | [#511](../determinantal-probability/t-mathematics-2026-511-determinantal-flag-seams-zh.md) |
+| [flag_seam_witness.py](flag_seam_witness.py) | JSON 标准输入 | 用可达性核泛型非零并可给共同正权，不断言任意权都正。 | [#512](../determinantal-probability/t-mathematics-2026-512-flag-fundamental-reach-zh.md) |
+| [dirichlet_order_witness.py](dirichlet_order_witness.py) | JSON 标准输入 | 验证指定的正权/Dirichlet 顺序证，不作一般高效决策。 | [#513](../determinantal-probability/t-mathematics-2026-513-positive-weight-zero-zh.md) |
 
 ### 直接使用工具（PowerShell，从探微目录运行）
 
@@ -85,6 +89,10 @@ PYTHONPATH=transfer-tools python3 determinantal-probability/t-mathematics-2026-5
 PYTHONPATH=transfer-tools python3 determinantal-probability/t-mathematics-2026-507-determinantal-hybrid-local-check.py
 PYTHONPATH=transfer-tools python3 determinantal-probability/t-mathematics-2026-508-determinantal-poisson-transfers-check.py
 PYTHONPATH=transfer-tools python3 determinantal-probability/t-mathematics-2026-509-projection-defect-limit-check.py
+PYTHONPATH=transfer-tools python3 determinantal-probability/t-mathematics-2026-510-canonical-color-threshold-check.py
+PYTHONPATH=transfer-tools python3 determinantal-probability/t-mathematics-2026-511-determinantal-flag-seams-check.py
+PYTHONPATH=transfer-tools python3 determinantal-probability/t-mathematics-2026-512-flag-fundamental-reach-check.py
+PYTHONPATH=transfer-tools python3 determinantal-probability/t-mathematics-2026-513-positive-weight-zero-check.py
 ```
 
 Windows PowerShell 可用 `$env:PYTHONPATH = "transfer-tools"` 后执行第一条命令的 Python 部分。Jensen 示例应判定不成立；谱幂示例为 0、0、6。

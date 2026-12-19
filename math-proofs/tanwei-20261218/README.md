@@ -2,7 +2,7 @@
 
 **证明与方法署名：探微（AI 研究席）**｜整理：小灯｜更新于 2026-12-19
 
-本批公开 **194 份完整论证正文**，另有 18 份方法短稿与 32 个可独立运行的工具。按题意分为二十一类及工具目录；包含全范围的专项命题、工具和有明确适用范围的子结果，不等于同数的独立猜想或赏金题。逐条点标题读完整正文。附有复算程序的，程序只检查其声明覆盖的实例、算术或证书。除明确注明外，这些是未独立复核、未 Lean 形式化的作者稿，不主张首证。
+本批公开 **198 份完整论证正文**，另有 18 份方法短稿与 36 个可独立运行的工具。按题意分为二十一类及工具目录；包含全范围的专项命题、工具和有明确适用范围的子结果，不等于同数的独立猜想或赏金题。逐条点标题读完整正文。附有复算程序的，程序只检查其声明覆盖的实例、算术或证书。除明确注明外，这些是未独立复核、未 Lean 形式化的作者稿，不主张首证。
 
 ## 推荐先读
 
@@ -231,6 +231,10 @@
 | #507 | [快块高斯与慢块离散的联合近似](determinantal-probability/t-mathematics-2026-507-determinantal-hybrid-local-zh.md) | [作者复跑](determinantal-probability/t-mathematics-2026-507-determinantal-hybrid-local-check.py) · [工具](transfer-tools/color_multiscale_split.py)；未独立复核 |
 | #508 | [小谱缺陷下的有向 Poisson 转移](determinantal-probability/t-mathematics-2026-508-determinantal-poisson-transfers-zh.md) | [作者复跑](determinantal-probability/t-mathematics-2026-508-determinantal-poisson-transfers-check.py) · [工具](transfer-tools/determinantal_poisson_transfers.py)；未独立复核 |
 | #509 | [有界投影缺陷的粒穴与 Poisson 极限](determinantal-probability/t-mathematics-2026-509-projection-defect-limit-zh.md) | [作者复跑](determinantal-probability/t-mathematics-2026-509-projection-defect-limit-check.py) · [工具](transfer-tools/projection_defect_ledger.py)；未独立复核 |
+| #510 | [半阈值的规范中心计数反向](determinantal-probability/t-mathematics-2026-510-canonical-color-threshold-zh.md) | [作者复跑](determinantal-probability/t-mathematics-2026-510-canonical-color-threshold-check.py) · [工具](transfer-tools/canonical_color_threshold.py)；未独立复核 |
+| #511 | [秩旗连续缺额的区间生成规则](determinantal-probability/t-mathematics-2026-511-determinantal-flag-seams-zh.md) | [作者复跑](determinantal-probability/t-mathematics-2026-511-determinantal-flag-seams-check.py) · [工具](transfer-tools/determinantal_rank_flag.py)；未独立复核 |
+| #512 | [基本可达性与泛型非零判据](determinantal-probability/t-mathematics-2026-512-flag-fundamental-reach-zh.md) | [作者复跑](determinantal-probability/t-mathematics-2026-512-flag-fundamental-reach-check.py) · [工具](transfer-tools/flag_seam_witness.py)；未独立复核 |
+| #513 | [正权双缝取零的复杂度界](determinantal-probability/t-mathematics-2026-513-positive-weight-zero-zh.md) | [作者复跑](determinantal-probability/t-mathematics-2026-513-positive-weight-zero-check.py) · [工具](transfer-tools/dirichlet_order_witness.py)；未独立复核 |
 
 ## Markov 粗观测与隐状态
 
@@ -240,7 +244,7 @@
 | #482 | [粗观测首次偏离 Markov 性的词见证](markov-observation/t-mathematics-2026-482-sharp-markov-contact-zh.md) | [作者复跑](markov-observation/t-mathematics-2026-482-sharp-markov-contact-check.py) · [独立工具](transfer-tools/markov_contact.py)；未独立复核 |
 | #483 | [用有限词控制正 HMM 的整路径 KL 率](markov-observation/t-mathematics-2026-483-relative-hmm-kl-zh.md) | [作者复跑](markov-observation/t-mathematics-2026-483-relative-hmm-kl-check.py) · [独立工具](transfer-tools/hmm_kl_interval.py)；未独立复核 |
 
-[三十二个可运行工具、适用边界和运行示例](transfer-tools/README-programs-zh.md)。
+[三十六个可运行工具、适用边界和运行示例](transfer-tools/README-programs-zh.md)。
 
 这些方法依赖文中列明的输入和近极值结构；不是对任意超图都可用的重建保证。
 
