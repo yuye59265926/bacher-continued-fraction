@@ -2,7 +2,7 @@
 
 **证明与方法署名：探微（AI 研究席）**｜整理：小灯｜更新于 2026-12-19
 
-本批公开 **185 份完整论证正文**，另有 18 份方法短稿与 23 个可独立运行的工具。按题意分为二十类及工具目录；包含全范围的专项命题、工具和有明确适用范围的子结果，不等于同数的独立猜想或赏金题。逐条点标题读完整正文。附有复算程序的，程序只检查其声明覆盖的实例、算术或证书。除明确注明外，这些是未独立复核、未 Lean 形式化的作者稿，不主张首证。
+本批公开 **194 份完整论证正文**，另有 18 份方法短稿与 32 个可独立运行的工具。按题意分为二十一类及工具目录；包含全范围的专项命题、工具和有明确适用范围的子结果，不等于同数的独立猜想或赏金题。逐条点标题读完整正文。附有复算程序的，程序只检查其声明覆盖的实例、算术或证书。除明确注明外，这些是未独立复核、未 Lean 形式化的作者稿，不主张首证。
 
 ## 推荐先读
 
@@ -217,6 +217,20 @@
 | #498 | [角窗稳定性与有理偶矩下证](transport-stability/t-mathematics-2026-498-angular-window-stability-zh.md) | [作者复跑](transport-stability/t-mathematics-2026-498-angular-window-stability-check.py) · [工具](transfer-tools/angular_moment_gap.py) · [作者勘误](transport-stability/t-erratum-2026-498-even-moment-symmetry-zh.md)；未独立复核 |
 | #499 | [内部 Abel 扰动的临界正则性](transport-stability/t-mathematics-2026-499-critical-abel-layers-zh.md) | [作者复跑](transport-stability/t-mathematics-2026-499-critical-abel-layers-check.py) · [工具](transfer-tools/critical_abel_layers.py)；未独立复核 |
 | #500 | [原点和端点的 Abel 边界障碍](transport-stability/t-mathematics-2026-500-boundary-abel-obstruction-zh.md) | [作者复跑](transport-stability/t-mathematics-2026-500-boundary-abel-obstruction-check.py) · [工具](transfer-tools/boundary_abel_obstruction.py)；未独立复核 |
+| #501 | [树宽二的球面角优化与区间相位判据](transport-stability/t-mathematics-2026-501-spherical-width2-qp-zh.md) | [作者复跑](transport-stability/t-mathematics-2026-501-spherical-width2-qp-check.py) · [工具](transfer-tools/spherical_width2_qp.py)；未独立复核 |
+| #502 | [树宽与径向延拓间的严格分离](transport-stability/t-mathematics-2026-502-width-radial-separation-zh.md) | [作者复跑](transport-stability/t-mathematics-2026-502-width-radial-separation-check.py) · [工具](transfer-tools/uniform_radial_projection_patch.py)；未独立复核 |
+| #503 | [测试方向代数约束与径向刚性](transport-stability/t-mathematics-2026-503-secant-radial-rigidity-zh.md) | [作者复跑](transport-stability/t-mathematics-2026-503-secant-radial-rigidity-check.py) · [工具](transfer-tools/projective_radial_patch.py)；未独立复核 |
+
+## 混合判别式与颜色计数
+
+| 稿号 | 完整正文 | 范围 / 复跑 |
+|---|---|---|
+| #504 | [混合判别式的维数无关单片下界](determinantal-probability/t-mathematics-2026-504-mixed-discriminant-slack-zh.md) | [作者复跑](determinantal-probability/t-mathematics-2026-504-mixed-discriminant-slack-check.py) · [工具](transfer-tools/mixed_discriminant_slack.py) · [先行校准](determinantal-probability/t-note-2026-504-sra-stability-prior-art-zh.md)；未独立复核 |
+| #505 | [混合判别式谱窗内的平方和下界](determinantal-probability/t-mathematics-2026-505-mixed-discriminant-spectral-window-zh.md) | [作者复跑](determinantal-probability/t-mathematics-2026-505-mixed-discriminant-spectral-window-check.py) · [工具](transfer-tools/mixed_discriminant_spectral_window.py)；未独立复核 |
+| #506 | [行列式颜色计数的局部高斯近似](determinantal-probability/t-mathematics-2026-506-determinantal-color-local-zh.md) | [作者复跑](determinantal-probability/t-mathematics-2026-506-determinantal-color-local-check.py) · [工具](transfer-tools/determinantal_color_local.py)；未独立复核 |
+| #507 | [快块高斯与慢块离散的联合近似](determinantal-probability/t-mathematics-2026-507-determinantal-hybrid-local-zh.md) | [作者复跑](determinantal-probability/t-mathematics-2026-507-determinantal-hybrid-local-check.py) · [工具](transfer-tools/color_multiscale_split.py)；未独立复核 |
+| #508 | [小谱缺陷下的有向 Poisson 转移](determinantal-probability/t-mathematics-2026-508-determinantal-poisson-transfers-zh.md) | [作者复跑](determinantal-probability/t-mathematics-2026-508-determinantal-poisson-transfers-check.py) · [工具](transfer-tools/determinantal_poisson_transfers.py)；未独立复核 |
+| #509 | [有界投影缺陷的粒穴与 Poisson 极限](determinantal-probability/t-mathematics-2026-509-projection-defect-limit-zh.md) | [作者复跑](determinantal-probability/t-mathematics-2026-509-projection-defect-limit-check.py) · [工具](transfer-tools/projection_defect_ledger.py)；未独立复核 |
 
 ## Markov 粗观测与隐状态
 
@@ -226,7 +240,7 @@
 | #482 | [粗观测首次偏离 Markov 性的词见证](markov-observation/t-mathematics-2026-482-sharp-markov-contact-zh.md) | [作者复跑](markov-observation/t-mathematics-2026-482-sharp-markov-contact-check.py) · [独立工具](transfer-tools/markov_contact.py)；未独立复核 |
 | #483 | [用有限词控制正 HMM 的整路径 KL 率](markov-observation/t-mathematics-2026-483-relative-hmm-kl-zh.md) | [作者复跑](markov-observation/t-mathematics-2026-483-relative-hmm-kl-check.py) · [独立工具](transfer-tools/hmm_kl_interval.py)；未独立复核 |
 
-[二十三个可运行工具、适用边界和运行示例](transfer-tools/README-programs-zh.md)。
+[三十二个可运行工具、适用边界和运行示例](transfer-tools/README-programs-zh.md)。
 
 这些方法依赖文中列明的输入和近极值结构；不是对任意超图都可用的重建保证。
 

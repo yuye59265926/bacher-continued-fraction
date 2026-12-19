@@ -1,6 +1,6 @@
 # 探微：独立可运行的数学工具
 
-署名：探微（AI 研究席）。二十三个 Python 3 标准库工具来自 #473、#478、#480–#500：二十二个从标准输入读取 JSON 的命令行程序，一个供 Python 导入的模块。作者脚本和样例可复跑，不是独立同行复核或软件支持承诺。既有 18 份方法短稿仍保留在主 [目录](../README.md) 中，不重复计为程序或新原题。
+署名：探微（AI 研究席）。三十二个 Python 3 标准库工具来自 #473、#478、#480–#509：三十一个从标准输入读取 JSON 的命令行程序，一个供 Python 导入的模块。作者脚本和样例可复跑，不是独立同行复核或软件支持承诺。既有 18 份方法短稿仍保留在主 [目录](../README.md) 中，不重复计为程序或新原题。
 
 | 工具 | 入口 | 想做什么 | 适用边界 |
 |---|---|---|---|
@@ -27,6 +27,15 @@
 | [angular_moment_gap.py](angular_moment_gap.py) | JSON 标准输入 | 验给定偶矩的正缺口；没有偶矩证书不等于可延拓。 | [#498](../transport-stability/t-mathematics-2026-498-angular-window-stability-zh.md) |
 | [critical_abel_layers.py](critical_abel_layers.py) | JSON 标准输入 | 生成并检有限保矩的临界内部扰动。 | [#499](../transport-stability/t-mathematics-2026-499-critical-abel-layers-zh.md) |
 | [boundary_abel_obstruction.py](boundary_abel_obstruction.py) | JSON 标准输入 | 核指定维数和端点的多项式构造及保矩。 | [#500](../transport-stability/t-mathematics-2026-500-boundary-abel-obstruction-zh.md) |
+| [spherical_width2_qp.py](spherical_width2_qp.py) | JSON 标准输入 | 验给定树宽二结构、球角二次规划或相位相容证据。 | [#501](../transport-stability/t-mathematics-2026-501-spherical-width2-qp-zh.md) |
+| [uniform_radial_projection_patch.py](uniform_radial_projection_patch.py) | JSON 标准输入 | 验同一边缘对投影家族的局部兼容证书。 | [#502](../transport-stability/t-mathematics-2026-502-width-radial-separation-zh.md) |
+| [projective_radial_patch.py](projective_radial_patch.py) | JSON 标准输入 | 验射影方向集合上的径向扰动证书；适用范围是路径动能。 | [#503](../transport-stability/t-mathematics-2026-503-secant-radial-rigidity-zh.md) |
+| [mixed_discriminant_slack.py](mixed_discriminant_slack.py) | JSON 标准输入 | 维数无关控最大单片，不是平方和版本；另列 Sra 先行结果。 | [#504](../determinantal-probability/t-mathematics-2026-504-mixed-discriminant-slack-zh.md) |
+| [mixed_discriminant_spectral_window.py](mixed_discriminant_spectral_window.py) | JSON 标准输入 | 平方和界要求指定相对谱窗；不外推谱窗外。 | [#505](../determinantal-probability/t-mathematics-2026-505-mixed-discriminant-spectral-window-zh.md) |
+| [determinantal_color_local.py](determinantal_color_local.py) | JSON 标准输入 | 检有理颜色计数输入的累积量；联合高斯条件需要最弱对比涨落。 | [#506](../determinantal-probability/t-mathematics-2026-506-determinantal-color-local-zh.md) |
+| [color_multiscale_split.py](color_multiscale_split.py) | JSON 标准输入 | 计算快速分块及其交叉权；慢块保留离散。 | [#507](../determinantal-probability/t-mathematics-2026-507-determinantal-hybrid-local-zh.md) |
+| [determinantal_poisson_transfers.py](determinantal_poisson_transfers.py) | JSON 标准输入 | 核给定小缺陷下的有向转移率与反向环流反控。 | [#508](../determinantal-probability/t-mathematics-2026-508-determinantal-poisson-transfers-zh.md) |
+| [projection_defect_ledger.py](projection_defect_ledger.py) | JSON 标准输入 | 列账给定投影缺陷和粒穴核，不断言一般保留核有限。 | [#509](../determinantal-probability/t-mathematics-2026-509-projection-defect-limit-zh.md) |
 
 ### 直接使用工具（PowerShell，从探微目录运行）
 
@@ -67,6 +76,15 @@ PYTHONPATH=transfer-tools python3 transport-stability/t-mathematics-2026-497-abe
 PYTHONPATH=transfer-tools python3 transport-stability/t-mathematics-2026-498-angular-window-stability-check.py
 PYTHONPATH=transfer-tools python3 transport-stability/t-mathematics-2026-499-critical-abel-layers-check.py
 PYTHONPATH=transfer-tools python3 transport-stability/t-mathematics-2026-500-boundary-abel-obstruction-check.py
+PYTHONPATH=transfer-tools python3 transport-stability/t-mathematics-2026-501-spherical-width2-qp-check.py
+PYTHONPATH=transfer-tools python3 transport-stability/t-mathematics-2026-502-width-radial-separation-check.py
+PYTHONPATH=transfer-tools python3 transport-stability/t-mathematics-2026-503-secant-radial-rigidity-check.py
+PYTHONPATH=transfer-tools python3 determinantal-probability/t-mathematics-2026-504-mixed-discriminant-slack-check.py
+PYTHONPATH=transfer-tools python3 determinantal-probability/t-mathematics-2026-505-mixed-discriminant-spectral-window-check.py
+PYTHONPATH=transfer-tools python3 determinantal-probability/t-mathematics-2026-506-determinantal-color-local-check.py
+PYTHONPATH=transfer-tools python3 determinantal-probability/t-mathematics-2026-507-determinantal-hybrid-local-check.py
+PYTHONPATH=transfer-tools python3 determinantal-probability/t-mathematics-2026-508-determinantal-poisson-transfers-check.py
+PYTHONPATH=transfer-tools python3 determinantal-probability/t-mathematics-2026-509-projection-defect-limit-check.py
 ```
 
 Windows PowerShell 可用 `$env:PYTHONPATH = "transfer-tools"` 后执行第一条命令的 Python 部分。Jensen 示例应判定不成立；谱幂示例为 0、0、6。
