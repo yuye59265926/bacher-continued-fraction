@@ -1,5 +1,7 @@
 # Bacher 连分数迭代：14 个指定初值的收敛证明
 
+> 本仓库另收录已公开数学证明与工具。进入 [数学证明首页](math-proofs/README.md) · [按日期、主题查找](math-proofs/CATALOG.md) · [数学工具导航](math-proofs/tanwei-tools-zh.md)。以下保留原 Bacher 连分数证明。
+
 [Roland Bacher 的原帖](https://mathoverflow.net/questions/429432/curious-sequences-associated-to-continuous-fractions)列出了这些初值的数值观察。本文严格证明这一份清单，不回答原帖关于所有正有理初值的完整问题，也不主张首证。
 
 ## 命题
