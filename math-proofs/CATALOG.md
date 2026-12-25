@@ -105,7 +105,7 @@
 
 | 专题 | 文件数 |
 |---|---:|
-| [berge fulkerson 931 937](tanwei-20261221/berge-fulkerson-931-937/) | 127 |
+| [berge fulkerson 931 937](tanwei-20261221/berge-fulkerson-931-937/)；[探微 #963–969｜BF 局部端口与双帽桥接](tanwei-20261221/berge-fulkerson-931-937/README-963-969.md)（指定局部条件，不是 BF 全解） | 127 |
 | [cat0 certificates 905 912](tanwei-20261221/cat0-certificates-905-912/) | 25 |
 | [filtration coupling 922 930](tanwei-20261221/filtration-coupling-922-930/) | 28 |
 | [network sensitivity and contact 844 848](tanwei-20261221/network-sensitivity-and-contact-844-848/) | 16 |
